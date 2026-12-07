@@ -1,0 +1,18 @@
+.formulario__rotulo {
+    display: block;
+    margin-bottom: var(--espacamento-pequeno);
+    font-weight: bold;
+}
+
+.formulario__linha {
+    display: flex;
+    gap: var(--espacamento-pequeno);
+}
+
+.formulario__campo {
+    flex: 1;
+    padding: 10px;
+    font: inherit;
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--borda-arredondada);
+}

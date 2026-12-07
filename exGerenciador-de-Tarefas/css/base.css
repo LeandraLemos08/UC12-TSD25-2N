@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cor-principal: #3b82f6;
+    --cor-perigo: #dc2626;
+    --cor-texto: #333;
+    --cor-fundo: #f2f2f2;
+    --cor-cartao: #fff;
+    --cor-borda: #ddd;
+
+    --espacamento-pequeno: 8px;
+    --espacamento-medio: 16px;
+    --espacamento-grande: 32px;
+
+    --borda-arredondada: 8px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+}

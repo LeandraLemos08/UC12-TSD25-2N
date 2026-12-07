@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Forca</title>
+    <link rel="stylesheet" href="css/main.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <h1 class="cabecalho__titulo">Jogo da Forca</h1>
+        <p class="cabecalho__subtitulo">Descubra a palavra antes que o boneco seja enforcado</p>
+    </header>
+
+    <main class="jogo">
+
+        <!-- Desenho da forca (cada parte do boneco aparece a cada erro) -->
+        <section class="reaper" aria-label="Desenho da forca">
+            <svg class="forca__desenho" viewBox="0 0 200 240" role="img" aria-label="Forca">
+                <!-- Estrutura (sempre visível) -->
+                <line class="forca__estrutura" x1="20" y1="230" x2="180" y2="230" />
+                <line class="forca__estrutura" x1="60" y1="230" x2="60" y2="20" />
+                <line class="forca__estrutura" x1="60" y1="20" x2="140" y2="20" />
+                <line class="forca__estrutura" x1="140" y1="20" x2="140" y2="50" />
+
+                <!-- Partes do boneco (aparecem na ordem, uma por erro) -->
+                <circle class="forca__parte" cx="140" cy="70" r="20" />
+                <line class="forca__parte" x1="140" y1="90" x2="140" y2="150" />
+                <line class="forca__parte" x1="140" y1="105" x2="115" y2="135" />
+                <line class="forca__parte" x1="140" y1="105" x2="165" y2="135" />
+                <line class="forca__parte" x1="140" y1="150" x2="118" y2="190" />
+                <line class="forca__parte" x1="140" y1="150" x2="162" y2="190" />
+            </svg>
+        </section>
+
+        <!-- Painel do jogo -->
+        <section class="painel">
+
+            <p class="dica">Dica: <span id="dica"></span></p>
+
+            <p class="word" id="palavra" aria-live="polite"></p>
+
+            <p class="status">
+                Erros: <strong id="contadorErros">0</strong> / <span id="maxErros">6</span>
+            </p>
+            <p class="status">
+                Letras erradas: <span id="letrasErradas">-</span>
+            </p>
+
+            <p class="mensagem" id="mensagem" role="status"></p>
+
+            <div class="keyboard" id="teclado" aria-label="Teclado de letras"></div>
+
+            <button class="button" id="botaoReiniciar" type="button">Novo jogo</button>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

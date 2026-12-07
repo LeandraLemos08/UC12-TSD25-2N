@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Tarefas</title>
+    <link rel="stylesheet" href="css/main.css">
+    <script src="js/script.js" defer></script>
+
+</head>
+
+<body>
+
+     <header class="cabecalho">
+        <h1 class="cabecalho_titulo">GetTasks</h1>
+     </header>
+
+    <main class="conteudo">
+
+        <div class="formulario">
+            <label class="formulario_rotulo" for="campoTarefa">Nova tarefa</label>
+            <div class="formulario_linha">
+                <input class="formulario_campo" type="text" id="campoTarefa" placeholder="Digite uma nova tarefa...">
+                <button class="button" id="buttonAdd" type="button">Adicionar?</button>
+            </div>
+        </div>
+
+        <section class="tarefas" id="listaTarefas" aria-label="Lista de Tarefas"></section>
+        
+    </main>
+
+</body>
+
+</html>

@@ -1,0 +1,17 @@
+.button {
+    padding: 10px 20px;
+    font: inherit;
+    color: #fff;
+    background-color: var(--cor-principal);
+    border: none;
+    border-radius: var(--borda-arredondada);
+    cursor: pointer;
+}
+
+.button:hover {
+    opacity: 0.85;
+}
+
+.button--warning {
+    background-color: var(--cor-perigo);
+}

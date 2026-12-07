@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil pessoal</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="perfil" id="perfil">
+
+        <div class="perfil__avatar" aria-hidden="true">SN</div>
+
+        <h1 class="perfil__nome" id="nome">Meu nome?</h1>
+
+        <p class="perfil__apresentacao" id="apresentacao">
+            Apenas mais um ser humano com problemas da vida.
+        </p>
+
+        <div class="perfil__fonte">
+            <button class="botao botao--secundario" id="diminuirFonte" type="button" aria-label="Diminuir fonte">A−</button>
+            <button class="botao botao--secundario" id="aumentarFonte" type="button" aria-label="Aumentar fonte">A+</button>
+        </div>
+
+        <label class="perfil__rotulo" for="novaApresentacao">Nova apresentação</label>
+        <textarea class="perfil__campo" id="novaApresentacao" rows="4" placeholder="Digite sua nova apresentação..."></textarea>
+        <p class="perfil__aviso" id="aviso" role="alert"></p>
+
+        <div class="perfil__acoes">
+            <button class="botao" id="botaoAtualizar" type="button">Atualizar texto</button>
+            <button class="botao botao--secundario" id="botaoTema" type="button">Alternar tema</button>
+        </div>
+
+    </main>
+
+</body>
+
+</html>

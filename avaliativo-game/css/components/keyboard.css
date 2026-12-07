@@ -1,0 +1,50 @@
+.keyboard {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--espacamento-pequeno);
+    max-width: 440px;
+}
+
+.tecla {
+    width: var(--tamanho-tecla);
+    height: var(--tamanho-tecla);
+    font: inherit;
+    font-weight: bold;
+    color: var(--cor-texto);
+    background-color: var(--cor-cartao);
+    border: 2px solid var(--cor-borda);
+    border-radius: var(--borda-arredondada);
+    cursor: pointer;
+}
+
+.tecla:hover:not(:disabled) {
+    border-color: var(--cor-principal);
+}
+
+.tecla:focus-visible {
+    outline: 3px solid var(--cor-principal);
+    outline-offset: 2px;
+}
+
+.tecla:disabled {
+    cursor: not-allowed;
+}
+
+.tecla--certa {
+    color: #ffffff;
+    background-color: var(--cor-acerto);
+    border-color: var(--cor-acerto);
+}
+
+.tecla--errada {
+    color: #ffffff;
+    background-color: var(--cor-erro);
+    border-color: var(--cor-erro);
+}
+
+@media (max-width: 480px) {
+    :root {
+        --tamanho-tecla: 38px;
+    }
+}

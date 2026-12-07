@@ -1,0 +1,18 @@
+.cabecalho {
+    padding: var(--espacamento-grande) var(--espacamento-medio);
+    text-align: center;
+    color: #fff;
+    background-color: var(--cor-principal);
+}
+
+.conteudo {
+    width: min(100% - 32px, 600px);
+    margin: var(--espacamento-grande) auto;
+}
+
+.tarefas {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacamento-medio);
+    margin-top: var(--espacamento-grande);
+}

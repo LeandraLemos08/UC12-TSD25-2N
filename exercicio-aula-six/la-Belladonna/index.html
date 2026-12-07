@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="La Belladonna: restaurante italiano de alta gastronomia. Sofisticação, tradição e uma experiência exclusiva.">
+    <title>La Belladonna | Alta Gastronomia Italiana</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Apenas o main.css é importado; ele junta todos os outros arquivos -->
+    <link rel="stylesheet" href="main.css">
+</head>
+
+<body>
+
+    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- Cabeçalho e navegação -->
+    <header class="cabecalho">
+        <div class="container cabecalho__interno">
+            <a class="logo" href="#inicio">
+                <span class="logo__nome">La Belladonna</span>
+                <span class="logo__lema">Ristorante · Dal 1987</span>
+            </a>
+
+            <nav class="menu" aria-label="Principal">
+                <a class="menu__item" href="#sobre">O Restaurante</a>
+                <a class="menu__item" href="#cardapio">Cardápio</a>
+                <a class="menu__item" href="#ambiente">Ambiente</a>
+                <a class="menu__item" href="#contato">Contato</a>
+                <a class="menu__item menu__item--destaque" href="#reservas">Reservar</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+
+        <!-- Apresentação principal -->
+        <section class="hero" id="inicio">
+            <div class="container">
+                <p class="hero__sobretitulo">Alta Gastronomia Italiana</p>
+                <h1 class="hero__titulo">La Belladonna</h1>
+                <p class="hero__texto">
+                    Uma noite na Itália sem sair da cidade. Receitas de família, ingredientes
+                    selecionados e um serviço pensado nos mínimos detalhes.
+                </p>
+                <div class="hero__acoes">
+                    <a class="botao" href="#reservas">Reservar mesa</a>
+                    <a class="botao botao--contorno" href="#cardapio">Ver cardápio</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre o restaurante -->
+        <section class="secao sobre" id="sobre">
+            <div class="container sobre__interno">
+                <figure class="sobre__imagem">
+                    <img src="img/salao.webp" alt="Salão principal do restaurante La Belladonna com mesas postas à luz de velas" loading="lazy">
+                </figure>
+
+                <div class="sobre__texto">
+                    <p class="secao__sobretitulo">Nossa história</p>
+                    <h2 class="secao__titulo">Tradição à mesa, elegância em cada detalhe</h2>
+                    <p>
+                        O La Belladonna nasceu do desejo de reunir a alma da cozinha italiana em um
+                        só lugar. Aqui, cada massa é feita à mão, cada molho cozinha lentamente e
+                        cada prato chega à mesa como uma pequena obra de arte.
+                    </p>
+                    <p>
+                        Nosso chef assina um menu que passeia pelo Piemonte, pela Toscana e pela
+                        Sicília, sempre com produtos frescos e vinhos escolhidos a dedo.
+                    </p>
+                    <ul class="destaques">
+                        <li class="destaques__item">
+                            <strong class="destaques__numero">35</strong>
+                            <span class="destaques__legenda">anos de tradição</span>
+                        </li>
+                        <li class="destaques__item">
+                            <strong class="destaques__numero">300</strong>
+                            <span class="destaques__legenda">rótulos na adega</span>
+                        </li>
+                        <li class="destaques__item">
+                            <strong class="destaques__numero">100%</strong>
+                            <span class="destaques__legenda">massas artesanais</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cardápio -->
+        <section class="secao secao--escura" id="cardapio">
+            <div class="container">
+                <div class="secao__cabecalho">
+                    <p class="secao__sobretitulo">Specialità della Casa</p>
+                    <h2 class="secao__titulo">Pratos e especialidades</h2>
+                    <p>Uma seleção do nosso menu de degustação, renovado a cada estação.</p>
+                </div>
+
+                <div class="lista-cards">
+
+                    <article class="card card--prato">
+                        <figure class="card__imagem">
+                            <img src="img/risoto.jpg" alt="Risoto de açafrão com ossobuco" loading="lazy">
+                        </figure>
+                        <div class="card__corpo">
+                            <h3 class="card__titulo">Risotto alla Milanese</h3>
+                            <p class="card__descricao">Arroz carnaroli, açafrão e ossobuco braseado por oito horas.</p>
+                            <span class="card__preco">R$ 138</span>
+                        </div>
+                    </article>
+
+                    <article class="card card--prato">
+                        <figure class="card__imagem">
+                            <img src="img/tagliatelle.jpg" alt="Tagliatelle fresco com trufa negra" loading="lazy">
+                        </figure>
+                        <div class="card__corpo">
+                            <h3 class="card__titulo">Tagliatelle al Tartufo</h3>
+                            <p class="card__descricao">Massa fresca, manteiga noisette, parmigiano e trufa negra.</p>
+                            <span class="card__preco">R$ 156</span>
+                        </div>
+                    </article>
+
+                    <article class="card card--prato">
+                        <figure class="card__imagem">
+                            <img src="img/branzino.jpg" alt="Filé de robalo grelhado com legumes" loading="lazy">
+                        </figure>
+                        <div class="card__corpo">
+                            <h3 class="card__titulo">Branzino al Forno</h3>
+                            <p class="card__descricao">Robalo assado com limão siciliano, ervas e legumes da estação.</p>
+                            <span class="card__preco">R$ 172</span>
+                        </div>
+                    </article>
+
+                    <article class="card card--prato">
+                        <figure class="card__imagem">
+                            <img src="img/tiramisu.jpg" alt="Tiramisù servido em taça" loading="lazy">
+                        </figure>
+                        <div class="card__corpo">
+                            <h3 class="card__titulo">Tiramisù Classico</h3>
+                            <p class="card__descricao">Mascarpone, café espresso e licor Marsala, feito a cada manhã.</p>
+                            <span class="card__preco">R$ 58</span>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Ambiente e experiência -->
+        <section class="secao" id="ambiente">
+            <div class="container">
+                <div class="secao__cabecalho">
+                    <p class="secao__sobretitulo">L'Esperienza</p>
+                    <h2 class="secao__titulo">Uma experiência feita para ser lembrada</h2>
+                </div>
+
+                <div class="lista-cards">
+                    <article class="card card--experiencia">
+                        <h3 class="card__titulo">Salão principal</h3>
+                        <p class="card__descricao">Lustres de cristal, veludo bordô e iluminação suave para jantares memoráveis.</p>
+                    </article>
+
+                    <article class="card card--experiencia">
+                        <h3 class="card__titulo">Adega climatizada</h3>
+                        <p class="card__descricao">Rótulos da Itália e do mundo, com sommelier à disposição para harmonizar o seu menu.</p>
+                    </article>
+
+                    <article class="card card--experiencia">
+                        <h3 class="card__titulo">Salas privativas</h3>
+                        <p class="card__descricao">Espaços reservados para aniversários, jantares de negócios e celebrações íntimas.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reservas -->
+        <section class="secao secao--escura" id="reservas">
+            <div class="container">
+                <div class="secao__cabecalho">
+                    <p class="secao__sobretitulo">Prenotazioni</p>
+                    <h2 class="secao__titulo">Reserve a sua mesa</h2>
+                    <p>Atendemos com hora marcada para garantir o melhor serviço.</p>
+                </div>
+
+                <form class="formulario" action="#" method="post">
+                    <div class="formulario__grupo">
+                        <label class="formulario__rotulo" for="nome">Nome completo</label>
+                        <input class="formulario__campo" type="text" id="nome" name="nome" required>
+                    </div>
+
+                    <div class="formulario__grupo">
+                        <label class="formulario__rotulo" for="email">E-mail</label>
+                        <input class="formulario__campo" type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="formulario__grupo">
+                        <label class="formulario__rotulo" for="data">Data</label>
+                        <input class="formulario__campo" type="date" id="data" name="data" required>
+                    </div>
+
+                    <div class="formulario__grupo">
+                        <label class="formulario__rotulo" for="pessoas">Pessoas</label>
+                        <select class="formulario__campo" id="pessoas" name="pessoas" required>
+                            <option value="">Selecione</option>
+                            <option value="2">2 pessoas</option>
+                            <option value="4">3 a 4 pessoas</option>
+                            <option value="6">5 a 6 pessoas</option>
+                            <option value="8">7 ou mais</option>
+                        </select>
+                    </div>
+
+                    <div class="formulario__grupo formulario__grupo--largo">
+                        <label class="formulario__rotulo" for="mensagem">Observações</label>
+                        <textarea class="formulario__campo" id="mensagem" name="mensagem" placeholder="Ocasião especial, restrições alimentares..."></textarea>
+                    </div>
+
+                    <button class="botao formulario__botao" type="submit">Confirmar reserva</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section class="secao" id="contato">
+            <div class="container">
+                <div class="secao__cabecalho">
+                    <p class="secao__sobretitulo">Dove Siamo</p>
+                    <h2 class="secao__titulo">Endereço e contato</h2>
+                </div>
+
+                <div class="lista-cards">
+                    <article class="card card--contato">
+                        <h3 class="card__titulo">Endereço</h3>
+                        <address class="card__descricao">
+                            Rua das Oliveiras, 1287<br>
+                            Jardins, São Paulo – SP
+                        </address>
+                    </article>
+
+                    <article class="card card--contato">
+                        <h3 class="card__titulo">Horários</h3>
+                        <p class="card__descricao">
+                            Ter a Qui: 19h às 23h<br>
+                            Sex e Sáb: 19h à 00h<br>
+                            Dom: 12h às 17h
+                        </p>
+                    </article>
+
+                    <article class="card card--contato">
+                        <h3 class="card__titulo">Fale conosco</h3>
+                        <p class="card__descricao">
+                            <a href="tel:+551100000000">(11) 0000-0000</a><br>
+                            <a href="mailto:reservas@labelladonna.com.br">reservas@labelladonna.com.br</a>
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <p class="rodape__nome">La Belladonna</p>
+        <p class="rodape__texto">© 2026 La Belladonna Ristorante. Todos os direitos reservados. Site fictício para fins didáticos.</p>
+    </footer>
+
+</body>
+
+</html>

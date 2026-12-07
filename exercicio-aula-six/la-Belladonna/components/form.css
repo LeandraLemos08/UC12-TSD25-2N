@@ -1,0 +1,55 @@
+/* ==========================================================
+   COMPONENTE: formulário de reservas
+   ========================================================== */
+
+   .formulario {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    max-width: 44rem;
+    margin: 0 auto;
+  }
+  
+  .formulario__grupo {
+    flex: 1 1 14rem;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  /* Variação: campo que ocupa a linha inteira */
+  .formulario__grupo--largo {
+    flex-basis: 100%;
+  }
+  
+  .formulario__rotulo {
+    margin-bottom: 0.4rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--cor-destaque);
+  }
+  
+  .formulario__campo {
+    width: 100%;
+    padding: 0.75rem 0.9rem;
+    font: inherit;
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--borda-arredondada);
+    color-scheme: dark;
+  }
+  
+  .formulario__campo::placeholder {
+    color: var(--cor-placeholder);
+  }
+  
+  textarea.formulario__campo {
+    min-height: 7rem;
+    resize: vertical;
+  }
+  
+  .formulario__botao {
+    margin-top: var(--espacamento-pequeno);
+  }

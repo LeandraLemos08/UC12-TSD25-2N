@@ -1,0 +1,23 @@
+.forca__desenho {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.forca__estrutura {
+    stroke: var(--cor-texto);
+    stroke-width: 6;
+    stroke-linecap: round;
+}
+
+.forca__parte {
+    fill: none;
+    stroke: var(--cor-erro);
+    stroke-width: 5;
+    stroke-linecap: round;
+    display: none;
+}
+
+.forca__parte--visivel {
+    display: block;
+}

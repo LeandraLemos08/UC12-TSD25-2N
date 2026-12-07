@@ -1,0 +1,19 @@
+.button {
+    padding: 12px 28px;
+    font: inherit;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: var(--cor-principal);
+    border: none;
+    border-radius: var(--borda-arredondada);
+    cursor: pointer;
+}
+
+.button:hover {
+    opacity: 0.85;
+}
+
+.button:focus-visible {
+    outline: 3px solid var(--cor-texto);
+    outline-offset: 2px;
+}

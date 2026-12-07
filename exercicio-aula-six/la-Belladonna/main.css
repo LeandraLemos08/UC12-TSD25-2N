@@ -1,0 +1,17 @@
+/* ==========================================================
+   MAIN: junta todos os arquivos CSS do projeto
+   (o HTML importa apenas este arquivo)
+   ========================================================== */
+
+/* BASE */
+@import url("components/base.css");
+
+/* LAYOUT */
+@import url("components/layout.css");
+
+/* COMPONENTES */
+@import url("components/button.css");
+@import url("components/nav.css");
+@import url("components/card.css");
+@import url("components/form.css");
+@import url("components/destaques.css");

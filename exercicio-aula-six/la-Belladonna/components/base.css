@@ -1,0 +1,130 @@
+/* ==========================================================
+   BASE: configurações gerais do projeto
+   (reset, variáveis, fontes e estilos de elementos)
+   ========================================================== */
+
+/* FONTES: carregadas pelo <link> no HTML (Cormorant Garamond e Figtree) */
+
+/* VARIÁVEIS */
+:root {
+    /* Cores */
+    --cor-fundo: #14090c;
+    --cor-fundo-secao: #1e0d12;
+    --cor-fundo-rodape: #0d0507;
+    --cor-texto: #f6efe3;
+    --cor-texto-suave: #cfc3b0;
+    --cor-placeholder: #8c7f6d;
+    --cor-principal: #7a1f2e;
+    --cor-principal-escura: #4d111b;
+    --cor-destaque: #c9a45c;
+    --cor-destaque-clara: #e3c98c;
+    --cor-borda: rgba(201, 164, 92, 0.35);
+  
+    /* Fontes */
+    --fonte-titulo: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+    --fonte-texto: "Figtree", "Segoe UI", system-ui, -apple-system, sans-serif;
+  
+    /* Espaçamentos */
+    --espacamento-pequeno: 0.5rem;
+    --espacamento-medio: 1.5rem;
+    --espacamento-grande: 3rem;
+    --espacamento-secao: clamp(3.5rem, 8vw, 6rem);
+    --espacamento-lateral: clamp(1rem, 5vw, 3rem);
+  
+    /* Medidas gerais */
+    --altura-cabecalho: 5rem;
+    --largura-maxima: 72rem;
+    --borda-arredondada: 2px;
+    --transicao: 0.2s;
+  }
+  
+  /* RESET */
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--altura-cabecalho) + 1rem);
+  }
+  
+  body {
+    margin: 0;
+    font-family: var(--fonte-texto);
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+  }
+  
+  /* ELEMENTOS GERAIS */
+  h1,
+  h2,
+  h3 {
+    font-family: var(--fonte-titulo);
+    font-weight: 600;
+    line-height: 1.1;
+    color: var(--cor-texto);
+    margin: 0 0 0.75rem;
+  }
+  
+  p {
+    margin: 0 0 1rem;
+    color: var(--cor-texto-suave);
+  }
+  
+  img {
+    display: block;
+    max-width: 100%;
+  }
+  
+  a {
+    color: var(--cor-destaque);
+    text-underline-offset: 0.2em;
+  }
+  
+  a:hover {
+    color: var(--cor-destaque-clara);
+  }
+  
+  /* ACESSIBILIDADE: foco visível */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 3px solid var(--cor-destaque);
+    outline-offset: 2px;
+  }
+  
+  /* ACESSIBILIDADE: link para pular direto ao conteúdo */
+  .pular-conteudo {
+    position: absolute;
+    top: -4rem;
+    left: 1rem;
+    z-index: 20;
+    padding: 0.5rem 1rem;
+    color: var(--cor-fundo);
+    background-color: var(--cor-destaque);
+    transition: top var(--transicao);
+  }
+  
+  .pular-conteudo:focus {
+    top: 1rem;
+    color: var(--cor-fundo);
+  }
+  
+  /* ACESSIBILIDADE: reduz animações */
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  
+    *,
+    *::before,
+    *::after {
+      transition: none !important;
+    }
+  }

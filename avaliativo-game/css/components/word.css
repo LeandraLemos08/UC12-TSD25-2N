@@ -1,0 +1,35 @@
+.dica {
+    color: var(--cor-texto-suave);
+}
+
+.word {
+    font-size: 2.2rem;
+    font-weight: bold;
+    letter-spacing: 0.15em;
+    overflow-wrap: anywhere;
+}
+
+.status {
+    color: var(--cor-texto-suave);
+}
+
+.mensagem {
+    min-height: 1.6em;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.mensagem--vitoria {
+    color: var(--cor-acerto);
+}
+
+.mensagem--derrota {
+    color: var(--cor-erro);
+}
+
+@media (max-width: 480px) {
+    .palavra {
+        font-size: 1.6rem;
+        letter-spacing: 0.1em;
+    }
+}

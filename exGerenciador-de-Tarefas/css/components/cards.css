@@ -1,0 +1,14 @@
+.card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--espacamento-medio);
+    padding: var(--espacamento-medio);
+    background-color: var(--cor-cartao);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--borda-arredondada);
+}
+
+.card__texto {
+    overflow-wrap: anywhere;
+}

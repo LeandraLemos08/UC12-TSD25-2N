@@ -1,0 +1,37 @@
+/* ==========================================================
+   COMPONENTE: botão
+   ========================================================== */
+
+   .botao {
+    display: inline-block;
+    padding: 0.85rem 2rem;
+    font: inherit;
+    font-weight: 600;
+    font-size: 0.9rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: var(--cor-fundo);
+    background-color: var(--cor-destaque);
+    border: 1px solid var(--cor-destaque);
+    border-radius: var(--borda-arredondada);
+    cursor: pointer;
+    transition: background-color var(--transicao), color var(--transicao), transform var(--transicao);
+  }
+  
+  .botao:hover {
+    color: var(--cor-fundo);
+    background-color: var(--cor-destaque-clara);
+    transform: translateY(-2px);
+  }
+  
+  /* Variação: botão só com contorno */
+  .botao--contorno {
+    color: var(--cor-destaque);
+    background-color: transparent;
+  }
+  
+  .botao--contorno:hover {
+    color: var(--cor-fundo);
+    background-color: var(--cor-destaque);
+  }

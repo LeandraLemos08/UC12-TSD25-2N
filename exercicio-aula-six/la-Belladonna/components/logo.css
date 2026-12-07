@@ -1,0 +1,72 @@
+/* ==========================================================
+   COMPONENTE: logo e menu de navegação
+   ========================================================== */
+
+/* LOGO */
+.logo {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    line-height: 1.1;
+  }
+  
+  .logo__nome {
+    font-family: var(--fonte-titulo);
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: var(--cor-destaque);
+    letter-spacing: 0.04em;
+  }
+  
+  .logo__lema {
+    font-size: 0.7rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--cor-texto-suave);
+  }
+  
+  /* MENU */
+  .menu {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 1.75rem;
+  }
+  
+  .menu__item {
+    padding: 0.25rem 0;
+    color: var(--cor-texto);
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+  }
+  
+  .menu__item:hover {
+    color: var(--cor-destaque);
+    border-bottom-color: var(--cor-destaque);
+  }
+  
+  /* Variação: item de destaque (Reservar) */
+  .menu__item--destaque {
+    padding: 0.5rem 1.25rem;
+    color: var(--cor-destaque);
+    border: 1px solid var(--cor-destaque);
+  }
+  
+  .menu__item--destaque:hover {
+    color: var(--cor-fundo);
+    background-color: var(--cor-destaque);
+  }
+  
+  @media (max-width: 600px) {
+    .logo {
+      align-items: center;
+    }
+  
+    .menu {
+      justify-content: center;
+    }
+  }

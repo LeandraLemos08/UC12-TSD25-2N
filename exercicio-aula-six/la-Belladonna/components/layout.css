@@ -1,0 +1,204 @@
+/* ==========================================================
+   LAYOUT: estrutura da página (onde as coisas ficam)
+   ========================================================== */
+
+/* CONTAINER: limita a largura do conteúdo e centraliza */
+.container {
+    width: 100%;
+    max-width: var(--largura-maxima);
+    margin: 0 auto;
+  }
+  
+  /* CABEÇALHO */
+  .cabecalho {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    min-height: var(--altura-cabecalho);
+    padding: 0.75rem var(--espacamento-lateral);
+    background-color: rgba(20, 9, 12, 0.96);
+    border-bottom: 1px solid var(--cor-borda);
+  }
+  
+  .cabecalho__interno {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem 2rem;
+  }
+  
+  /* HERO (apresentação principal) */
+  .hero {
+    display: flex;
+    align-items: center;
+    min-height: min(85vh, 46rem);
+    padding: var(--espacamento-secao) var(--espacamento-lateral);
+    /* Camada escura + foto do restaurante + degradê de reserva (se a foto não existir) */
+    background-image:
+      linear-gradient(180deg, rgba(20, 9, 12, 0.55), rgba(20, 9, 12, 0.92)),
+      url("../img/hero.jpg"),
+      radial-gradient(circle at 70% 30%, var(--cor-principal) 0%, var(--cor-fundo) 70%);
+    background-size: cover;
+    background-position: center;
+  }
+  
+  .hero__sobretitulo {
+    margin-bottom: 1rem;
+    font-size: 0.85rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--cor-destaque);
+  }
+  
+  .hero__titulo {
+    font-size: clamp(3.5rem, 12vw, 7.5rem);
+    font-weight: 700;
+    margin-bottom: 1.25rem;
+  }
+  
+  .hero__texto {
+    max-width: 34rem;
+    font-size: 1.2rem;
+  }
+  
+  .hero__acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+  
+  /* SEÇÕES (estrutura comum) */
+  .secao {
+    padding: var(--espacamento-secao) var(--espacamento-lateral);
+  }
+  
+  .secao--escura {
+    background-color: var(--cor-fundo-secao);
+    border-top: 1px solid var(--cor-borda);
+    border-bottom: 1px solid var(--cor-borda);
+  }
+  
+  .secao__cabecalho {
+    max-width: 38rem;
+    margin: 0 auto var(--espacamento-grande);
+    text-align: center;
+  }
+  
+  .secao__sobretitulo {
+    margin-bottom: 0.75rem;
+    font-size: 0.8rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--cor-destaque);
+  }
+  
+  .secao__titulo {
+    font-size: clamp(2rem, 5vw, 3.25rem);
+  }
+  
+  /* SOBRE: imagem ao lado do texto */
+  .sobre__interno {
+    display: flex;
+    align-items: center;
+    gap: clamp(2rem, 5vw, 4rem);
+  }
+  
+  .sobre__imagem {
+    flex: 1;
+    margin: 0;
+    min-height: 28rem;
+    background: linear-gradient(135deg, var(--cor-principal), var(--cor-principal-escura));
+    border: 1px solid var(--cor-borda);
+    outline: 1px solid var(--cor-borda);
+    outline-offset: 10px;
+    overflow: hidden;
+  }
+  
+  .sobre__imagem img {
+    width: 100%;
+    height: 100%;
+    min-height: 28rem;
+    object-fit: cover;
+  }
+  
+  .sobre__texto {
+    flex: 1;
+  }
+  
+  /* LISTAS DE CARDS (cardápio, ambiente e contato) */
+  .lista-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espacamento-medio);
+  }
+  
+  /* RODAPÉ */
+  .rodape {
+    padding: 2rem 1rem;
+    text-align: center;
+    background-color: var(--cor-fundo-rodape);
+    border-top: 1px solid var(--cor-borda);
+  }
+  
+  .rodape__nome {
+    margin-bottom: 0.25rem;
+    font-family: var(--fonte-titulo);
+    font-size: 1.6rem;
+    color: var(--cor-destaque);
+  }
+  
+  .rodape__texto {
+    margin: 0 auto;
+    font-size: 0.85rem;
+  }
+  
+  /* RESPONSIVIDADE DO LAYOUT */
+  @media (max-width: 800px) {
+    .sobre__interno {
+      flex-direction: column;
+    }
+  
+    .sobre__imagem {
+      width: 100%;
+      min-height: 18rem;
+      outline-offset: 6px;
+    }
+  
+    .sobre__imagem img {
+      min-height: 18rem;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    html {
+      scroll-padding-top: 1rem;
+    }
+  
+    body {
+      font-size: 1rem;
+    }
+  
+    .cabecalho {
+      position: static;
+    }
+  
+    .cabecalho__interno {
+      justify-content: center;
+      text-align: center;
+    }
+  
+    .hero {
+      text-align: center;
+    }
+  
+    .hero__texto {
+      margin-left: auto;
+      margin-right: auto;
+    }
+  
+    .hero__acoes {
+      justify-content: center;
+    }
+  }
