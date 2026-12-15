@@ -71,7 +71,6 @@
         <section class="secao">
             <div class="container contato-layout">
 
-                <!-- Formulário de contato -->
                 <div>
                     <form class="formulario" id="formContato" novalidate>
                         <h2 class="formulario__titulo">Envie sua mensagem</h2>
@@ -128,7 +127,9 @@
                         <button class="botao botao--primario" type="submit">Enviar mensagem</button>
                     </form>
 
-                    <div class="mensagem-sucesso" id="mensagemSucesso" role="status" tabindex="-1" hidden></div>
+                <div class="mensagem-sucesso" id="mensagemSucesso" role="status" tabindex="-1" hidden>
+                  <img class="icone" src="../assets/icons/icone-sucesso.svg" alt="">
+                  <span id="textoSucesso"></span>
                 </div>
 
                 <aside class="painel-info" aria-labelledby="tituloInfo">
