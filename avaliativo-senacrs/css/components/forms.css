@@ -110,6 +110,8 @@
   
   .chip {
     display: inline-flex;
+    align-items: center; 
+    gap: 0.5rem;
     padding: 0.45rem 1rem;
     font: inherit;
     font-size: 0.92rem;
