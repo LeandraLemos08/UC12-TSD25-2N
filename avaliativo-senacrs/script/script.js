@@ -124,6 +124,7 @@ const cursos = [
 const unidades = [
     {
         nome: "Senac Lindóia",
+        imagem: "unidade-lindoia.jpg",
         cidade: "Porto Alegre",
         endereco: "Av. Assis Brasil, 3522, Jardim Lindóia, CEP 91010-003",
         telefone: "(51) 3376-6661",
@@ -134,6 +135,7 @@ const unidades = [
     },
     {
         nome: "Senac Tech",
+        imagem: "unidade-tech.jpg",
         cidade: "Porto Alegre",
         endereco: "Av. Venâncio Aires, 93, Cidade Baixa, CEP 90040-191",
         telefone: "(51) 3288-7750",
@@ -144,6 +146,7 @@ const unidades = [
     },
     {
         nome: "Senac Distrito Criativo",
+        imagem: "unidade-distrito-criativo.jpg",
         cidade: "Porto Alegre",
         endereco: "Cristóvão Colombo, 545 (Prédio 02), Floresta, CEP 90560-003",
         telefone: "(51) 3376-6882",
@@ -154,6 +157,7 @@ const unidades = [
     },
     {
         nome: "Senac Caxias do Sul",
+        imagem: "unidade-caxias-do-sul.jpg",
         cidade: "Caxias do Sul",
         endereco: "Av. Júlio de Castilhos, 3638, Cinquentenário, CEP 95010-002",
         telefone: "(54) 3225-1666",
@@ -164,6 +168,7 @@ const unidades = [
     },
     {
         nome: "Senac Pelotas",
+        imagem: "unidade-pelotas.jpg",
         cidade: "Pelotas",
         endereco: "Rua Dom Pedro II, 901, Centro, CEP 96010-300",
         telefone: "(53) 2018-1822",
@@ -174,6 +179,7 @@ const unidades = [
     },
     {
         nome: "Senac Gramado",
+        imagem: "unidade-gramado.jpg",
         cidade: "Gramado",
         endereco: "Av. das Hortênsias, 516, Planalto, CEP 95670-150",
         telefone: "(54) 3286-4445",
@@ -184,6 +190,7 @@ const unidades = [
     },
     {
         nome: "Senac Santa Maria",
+        imagem: "unidade-santa-maria.jpg",
         cidade: "Santa Maria",
         endereco: "Professor Braga, 60, Centro, CEP 97015-530",
         telefone: "(55) 2018-1260",
@@ -194,6 +201,7 @@ const unidades = [
     },
     {
         nome: "Senac Passo Fundo",
+        imagem: "unidade-passo-fundo.jpg",
         cidade: "Passo Fundo",
         endereco: "Sete de Setembro, 1045, Centro, CEP 99010-122",
         telefone: "(54) 3142-0030",
