@@ -341,6 +341,7 @@ function criarCardUnidade(unidade) {
 
     const itemWhatsapp = criar("li");
     const linkWhatsapp = criar("a", "", `WhatsApp: ${unidade.whatsapp}`);
+    linkWhatsapp.prepend(criarIcone("icone-whatsapp.svg"));
     linkWhatsapp.href = `https://wa.me/55${somenteDigitos(unidade.whatsapp)}`;
     linkWhatsapp.target = "_blank";
     linkWhatsapp.rel = "noopener noreferrer";
