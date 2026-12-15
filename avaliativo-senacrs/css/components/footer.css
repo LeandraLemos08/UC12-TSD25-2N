@@ -63,3 +63,9 @@
       gap: var(--espaco-3);
     }
   }
+
+.rodape__rede {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
