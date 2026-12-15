@@ -206,8 +206,7 @@
     gap: var(--espaco-4);
   }
   
-  @media (max-width: 900px) {
-    /* minmax(0, 1fr) deixa a coluna encolher abaixo do tamanho natural do conteúdo */
+  @media (max-width: 900px) {   
     .chamada,
     .duas-colunas,
     .contato-layout {
@@ -239,3 +238,37 @@
       grid-template-columns: minmax(0, 1fr);
     }
   }
+
+.hero__grade {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: var(--espaco-4);
+  align-items: center;
+}
+
+.hero__figura {
+  margin: 0;
+}
+
+.hero__imagem {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border: 6px solid var(--cor-branco);
+  border-radius: var(--raio);
+  box-shadow: var(--sombra-forte);
+}
+
+.chamada__icone {
+  margin-bottom: var(--espaco-1);
+}
+
+@media (max-width: 900px) {
+  .hero__grade {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
