@@ -315,6 +315,9 @@ card.appendChild(selo);
 
 function criarCardUnidade(unidade) {
     const card = criar("article", "card-unidade");
+    const figura = criar("figure", "card-unidade__imagem");
+     figura.appendChild(criarImagem(unidade.imagem, `Fachada da unidade ${unidade.nome}`));
+     card.appendChild(figura);
 
     const cabecalho = criar("header", "card-unidade__cabecalho");
     cabecalho.appendChild(criar("span", "selo", unidade.cidade));
@@ -322,12 +325,12 @@ function criarCardUnidade(unidade) {
     card.appendChild(cabecalho);
 
     const blocoEndereco = criar("div");
-    blocoEndereco.appendChild(criar("p", "card-unidade__rotulo", "Endereço"));
+    blocoEndereco.appendChild(criarRotulo("icone-localizacao.svg", "Endereço"));
     blocoEndereco.appendChild(criar("address", "card-unidade__endereco", unidade.endereco));
     card.appendChild(blocoEndereco);
 
     const blocoContato = criar("div");
-    blocoContato.appendChild(criar("p", "card-unidade__rotulo", "Contato"));
+    blocoContato.appendChild(criarRotulo("icone-telefone.svg", "Contato"));
     const listaContato = criar("ul", "card-unidade__lista");
 
     const itemTelefone = criar("li");
@@ -348,7 +351,7 @@ function criarCardUnidade(unidade) {
     card.appendChild(blocoContato);
 
     const blocoHorario = criar("div");
-    blocoHorario.appendChild(criar("p", "card-unidade__rotulo", "Horário de atendimento"));
+    blocoHorario.appendChild(criarRotulo("icone-relogio.svg", "Horário de atendimento"));
     const listaHorarios = criar("ul", "card-unidade__lista");
 
     unidade.horarios.forEach((horario) => {
