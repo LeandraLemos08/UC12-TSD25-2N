@@ -441,6 +441,11 @@ function iniciarPaginaCursos() {
 
         document.querySelector("#detalheCategoria").textContent = categorias[curso.categoria];
         document.querySelector("#detalheTitulo").textContent = curso.nome;
+
+ const imagemDetalhe = document.querySelector("#detalheImagem");
+        imagemDetalhe.src = `${raiz}assets/images/${imagensCategorias[curso.categoria]}`;
+        imagemDetalhe.alt = `Imagem ilustrativa do curso ${curso.nome}`;
+       
         document.querySelector("#detalheResumo").textContent = curso.resumo;
         document.querySelector("#detalheModalidade").textContent = curso.modalidade;
         document.querySelector("#detalheInscricao").href = `contato.html?curso=${curso.id}`;
