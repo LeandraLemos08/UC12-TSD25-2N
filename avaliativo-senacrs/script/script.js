@@ -242,6 +242,29 @@ function criar(tag, classes, texto) {
     return elemento;
 }
 
+function criarIcone(arquivo, classes) {
+    const icone = document.createElement("img");
+    icone.className = classes || "icone icone--pequeno";
+    icone.src = `${raiz}assets/icons/${arquivo}`;
+    icone.alt = "";
+    return icone;
+}
+
+function criarImagem(arquivo, alt) {
+    const imagem = document.createElement("img");
+    imagem.src = `${raiz}assets/images/${arquivo}`;
+    imagem.alt = alt;
+    imagem.loading = "lazy";
+    return imagem;
+}
+
+function criarRotulo(arquivoIcone, texto) {
+    const rotulo = criar("p", "card-unidade__rotulo");
+    rotulo.appendChild(criarIcone(arquivoIcone));
+    rotulo.append(texto);
+    return rotulo;
+}
+
 function atualizarUrl(url) {
     try {
         history.pushState(null, "", url);
