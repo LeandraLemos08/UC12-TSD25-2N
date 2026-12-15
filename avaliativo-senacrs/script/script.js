@@ -6,6 +6,22 @@ const categorias = {
     aprendiz: "Jovem Aprendiz"
 };
 
+const imagensCategorias = {
+    livres: "curso-livres.jpg",
+    tecnicos: "curso-tecnicos.jpg",
+    graduacao: "curso-graduacao.jpg",
+    mba: "curso-mba.jpg",
+    aprendiz: "curso-aprendiz.jpg"
+};
+
+const iconesCategorias = {
+    livres: "icone-livres.svg",
+    tecnicos: "icone-tecnicos.svg",
+    graduacao: "icone-graduacao.svg",
+    mba: "icone-mba.svg",
+    aprendiz: "icone-aprendiz.svg"
+};
+
 const cursos = [
     {
         id: "tecnico-administracao",
