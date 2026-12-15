@@ -292,8 +292,14 @@ if (menuToggle && menuPainel) {
 
 function criarCardCurso(curso) {
     const card = criar("article", "card-curso");
+    const figura = criar("figure", "card-curso__imagem");
+    figura.appendChild(criarImagem(imagensCategorias[curso.categoria], `Imagem ilustrativa do curso ${curso.nome}`));
+    card.appendChild(figura);
 
-    card.appendChild(criar("span", "selo", categorias[curso.categoria]));
+    const selo = criar("span", "selo");
+selo.appendChild(criarIcone(iconesCategorias[curso.categoria], "icone icone--pequeno"));
+selo.append(categorias[curso.categoria]);
+card.appendChild(selo);
     card.appendChild(criar("h3", "card-curso__titulo", curso.nome));
     card.appendChild(criar("p", "card-curso__resumo", curso.resumo));
     card.appendChild(criar("p", "card-curso__meta", curso.modalidade));
