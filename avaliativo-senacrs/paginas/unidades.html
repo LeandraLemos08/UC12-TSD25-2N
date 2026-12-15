@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Encontre unidades do Senac-RS por cidade, com endereço, contato e horário de funcionamento.">
+    <meta name="theme-color" content="#004a8d">
+    <title>Unidades | Senac-RS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/main.css">
+    <script src="../script/script.js" defer></script>
+</head>
+
+<body data-raiz="../">
+
+    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <div class="container cabecalho__interno">
+
+            <a class="logo" href="../index.html" aria-label="Senac RS, página inicial">
+                <span class="logo__marca">Senac</span>
+                <span class="logo__sigla">RS</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="menuPainel">
+                <span class="menu-toggle__icone" aria-hidden="true"></span>
+                <span class="sr-only">Abrir menu</span>
+            </button>
+
+            <div class="menu-painel" id="menuPainel">
+                <nav aria-label="Principal">
+                    <ul class="menu">
+                        <li><a class="menu__link" href="../index.html">Início</a></li>
+                        <li><a class="menu__link" href="cursos.html">Cursos</a></li>
+                        <li><a class="menu__link" href="unidades.html" aria-current="page">Unidades</a></li>
+                        <li><a class="menu__link" href="contato.html">Contato</a></li>
+                    </ul>
+                </nav>
+
+                <form class="busca busca--cabecalho" action="cursos.html" role="search">
+                    <label class="sr-only" for="buscaCabecalho">Buscar cursos</label>
+                    <input class="busca__campo" id="buscaCabecalho" type="search" name="busca" placeholder="Buscar cursos">
+                    <button class="botao botao--secundario botao--pequeno" type="submit">Buscar</button>
+                </form>
+            </div>
+
+        </div>
+    </header>
+
+    <main id="conteudo">
+
+        <!-- Título da página -->
+        <section class="pagina-titulo">
+            <div class="container">
+                <nav aria-label="Você está em">
+                    <ol class="migalhas">
+                        <li class="migalhas__item"><a href="../index.html">Início</a></li>
+                        <li class="migalhas__item" aria-current="page">Unidades</li>
+                    </ol>
+                </nav>
+                <h1 class="pagina-titulo__titulo">Unidades</h1>
+                <p class="pagina-titulo__texto">Pesquise pela cidade e veja endereço, contato e horário de atendimento.</p>
+            </div>
+        </section>
+
+        <!-- Pesquisa e lista de unidades -->
+        <section class="secao">
+            <div class="container">
+
+                <form class="busca busca--pagina" id="formCidade" role="search">
+                    <label class="sr-only" for="campoCidade">Pesquisar unidade por cidade</label>
+                    <input class="busca__campo" id="campoCidade" type="search" placeholder="Pesquisar por cidade">
+                    <button class="botao botao--secundario" type="submit">Pesquisar</button>
+                </form>
+
+                <p class="contagem" id="contadorUnidades" aria-live="polite"></p>
+
+                <div class="grade grade--larga" id="listaUnidades"></div>
+
+                <div class="vazio" id="semUnidades" hidden>
+                    <p><strong>Nenhuma unidade encontrada para essa cidade.</strong></p>
+                    <p>Confira a grafia ou veja a lista completa no <a href="https://www.senacrs.com.br/" target="_blank" rel="noopener noreferrer">site oficial</a>.</p>
+                </div>
+
+                <noscript><p class="nota">Ative o JavaScript para ver a lista de unidades.</p></noscript>
+
+                <p class="nota">Esta lista mostra unidades selecionadas. Horários podem mudar em feriados e recessos: confirme com a unidade antes de ir.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape__grade">
+
+                <div>
+                    <a class="logo" href="../index.html" aria-label="Senac RS, página inicial">
+                        <span class="logo__marca">Senac</span>
+                        <span class="logo__sigla">RS</span>
+                    </a>
+                    <p class="rodape__texto">Educação profissional para quem quer aprender, trabalhar e crescer.</p>
+                </div>
+
+                <nav aria-label="Cursos">
+                    <h2 class="rodape__titulo">Cursos</h2>
+                    <ul class="rodape__lista">
+                        <li><a href="cursos.html?categoria=livres">Cursos Livres</a></li>
+                        <li><a href="cursos.html?categoria=tecnicos">Técnicos</a></li>
+                        <li><a href="cursos.html?categoria=graduacao">Graduação</a></li>
+                        <li><a href="cursos.html?categoria=mba">MBA</a></li>
+                        <li><a href="cursos.html?categoria=aprendiz">Jovem Aprendiz</a></li>
+                    </ul>
+                </nav>
+
+                <nav aria-label="Institucional">
+                    <h2 class="rodape__titulo">Institucional</h2>
+                    <ul class="rodape__lista">
+                        <li><a href="https://www.senacrs.com.br/page/institucional-historico" target="_blank" rel="noopener noreferrer">Histórico</a></li>
+                        <li><a href="https://www.senacrs.com.br/page/institucional-missao" target="_blank" rel="noopener noreferrer">Missão</a></li>
+                        <li><a href="https://www.senacrs.com.br/page/institucional-qualidade" target="_blank" rel="noopener noreferrer">Política de Qualidade</a></li>
+                        <li><a href="https://www.senacrs.com.br/page/sala-imprensa" target="_blank" rel="noopener noreferrer">Sala de Imprensa</a></li>
+                        <li><a href="https://trabalhenosistema.com.br/" target="_blank" rel="noopener noreferrer">Trabalhe Conosco</a></li>
+                    </ul>
+                </nav>
+
+                <nav aria-label="Atendimento e redes sociais">
+                    <h2 class="rodape__titulo">Atendimento</h2>
+                    <ul class="rodape__lista">
+                        <li><a href="unidades.html">Unidades</a></li>
+                        <li><a href="contato.html">Fale conosco</a></li>
+                        <li><a href="https://www.instagram.com/senacrs/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                        <li><a href="https://www.facebook.com/senacrsoficial" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                        <li><a href="https://www.linkedin.com/school/senac-rs/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://www.youtube.com/@senacrsoficial" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                    </ul>
+                </nav>
+
+            </div>
+
+            <p class="rodape__base">
+                Projeto acadêmico de redesign, sem vínculo oficial. Marcas e conteúdos pertencem ao Senac-RS.
+                Informações oficiais em <a href="https://www.senacrs.com.br/" target="_blank" rel="noopener noreferrer">senacrs.com.br</a>.
+            </p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

@@ -45,6 +45,11 @@
 
 @media (max-width: 480px) {
     :root {
-        --tamanho-tecla: 38px;
+        --tamanho-tecla: 36px;
+    }
+
+    .keyboard {
+        gap: 6px;
+        max-width: 300px;
     }
 }

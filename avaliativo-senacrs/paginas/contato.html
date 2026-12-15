@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Fale com o Senac-RS: formulário de contato e informações institucionais.">
+    <meta name="theme-color" content="#004a8d">
+    <title>Contato | Senac-RS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/main.css">
+    <script src="../script/script.js" defer></script>
+</head>
+
+<body data-raiz="../">
+
+    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <div class="container cabecalho__interno">
+
+            <a class="logo" href="../index.html" aria-label="Senac RS, página inicial">
+                <span class="logo__marca">Senac</span>
+                <span class="logo__sigla">RS</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="menuPainel">
+                <span class="menu-toggle__icone" aria-hidden="true"></span>
+                <span class="sr-only">Abrir menu</span>
+            </button>
+
+            <div class="menu-painel" id="menuPainel">
+                <nav aria-label="Principal">
+                    <ul class="menu">
+                        <li><a class="menu__link" href="../index.html">Início</a></li>
+                        <li><a class="menu__link" href="cursos.html">Cursos</a></li>
+                        <li><a class="menu__link" href="unidades.html">Unidades</a></li>
+                        <li><a class="menu__link" href="contato.html" aria-current="page">Contato</a></li>
+                    </ul>
+                </nav>
+
+                <form class="busca busca--cabecalho" action="cursos.html" role="search">
+                    <label class="sr-only" for="buscaCabecalho">Buscar cursos</label>
+                    <input class="busca__campo" id="buscaCabecalho" type="search" name="busca" placeholder="Buscar cursos">
+                    <button class="botao botao--secundario botao--pequeno" type="submit">Buscar</button>
+                </form>
+            </div>
+
+        </div>
+    </header>
+
+    <main id="conteudo">
+
+        <!-- Título da página -->
+        <section class="pagina-titulo">
+            <div class="container">
+                <nav aria-label="Você está em">
+                    <ol class="migalhas">
+                        <li class="migalhas__item"><a href="../index.html">Início</a></li>
+                        <li class="migalhas__item" aria-current="page">Contato</li>
+                    </ol>
+                </nav>
+                <h1 class="pagina-titulo__titulo">Fale com o Senac-RS</h1>
+                <p class="pagina-titulo__texto">Envie sua dúvida ou consulte os canais oficiais de atendimento.</p>
+            </div>
+        </section>
+
+        <section class="secao">
+            <div class="container contato-layout">
+
+                <!-- Formulário de contato -->
+                <div>
+                    <form class="formulario" id="formContato" novalidate>
+                        <h2 class="formulario__titulo">Envie sua mensagem</h2>
+                        <p class="formulario__texto">Campos com * são obrigatórios.</p>
+
+                        <div class="formulario__grade">
+
+                            <div class="campo">
+                                <label class="campo__rotulo" for="nome">Nome completo *</label>
+                                <input class="campo__entrada" id="nome" name="nome" type="text" autocomplete="name" data-validar aria-required="true" aria-describedby="erro-nome">
+                                <p class="campo__erro" id="erro-nome"></p>
+                            </div>
+
+                            <div class="campo">
+                                <label class="campo__rotulo" for="email">E-mail *</label>
+                                <input class="campo__entrada" id="email" name="email" type="email" autocomplete="email" data-validar aria-required="true" aria-describedby="erro-email">
+                                <p class="campo__erro" id="erro-email"></p>
+                            </div>
+
+                            <div class="campo">
+                                <label class="campo__rotulo" for="telefone">Telefone (opcional)</label>
+                                <input class="campo__entrada" id="telefone" name="telefone" type="tel" autocomplete="tel" placeholder="(51) 99999-9999" data-validar aria-describedby="erro-telefone">
+                                <p class="campo__erro" id="erro-telefone"></p>
+                            </div>
+
+                            <div class="campo">
+                                <label class="campo__rotulo" for="assunto">Assunto *</label>
+                                <select class="campo__entrada" id="assunto" name="assunto" data-validar aria-required="true" aria-describedby="erro-assunto">
+                                    <option value="">Selecione</option>
+                                    <option value="cursos">Informações sobre cursos</option>
+                                    <option value="matriculas">Matrículas e bolsas</option>
+                                    <option value="unidades">Unidades e horários</option>
+                                    <option value="outros">Outros assuntos</option>
+                                </select>
+                                <p class="campo__erro" id="erro-assunto"></p>
+                            </div>
+
+                            <div class="campo campo--largo">
+                                <label class="campo__rotulo" for="mensagem">Mensagem *</label>
+                                <textarea class="campo__entrada" id="mensagem" name="mensagem" data-validar aria-required="true" aria-describedby="erro-mensagem"></textarea>
+                                <p class="campo__erro" id="erro-mensagem"></p>
+                            </div>
+
+                            <div class="campo campo--largo">
+                                <label class="campo-check" for="consentimento">
+                                    <input type="checkbox" id="consentimento" name="consentimento" data-validar aria-required="true" aria-describedby="erro-consentimento">
+                                    <span>Concordo com o uso dos meus dados para retorno deste contato. *</span>
+                                </label>
+                                <p class="campo__erro" id="erro-consentimento"></p>
+                            </div>
+
+                        </div>
+
+                        <button class="botao botao--primario" type="submit">Enviar mensagem</button>
+                    </form>
+
+                    <div class="mensagem-sucesso" id="mensagemSucesso" role="status" tabindex="-1" hidden></div>
+                </div>
+
+                <!-- Informações institucionais -->
+                <aside class="painel-info" aria-labelledby="tituloInfo">
+                    <h2 class="painel-info__titulo" id="tituloInfo">Canais oficiais</h2>
+
+                    <ul class="painel-info__lista">
+                        <li><a href="https://www.senacrs.com.br/faleconosco" target="_blank" rel="noopener noreferrer">Fale Conosco (site oficial)</a></li>
+                        <li><a href="unidades.html">Telefone e WhatsApp das unidades</a></li>
+                        <li><a href="https://www.senacrs.com.br/page/sala-imprensa" target="_blank" rel="noopener noreferrer">Sala de Imprensa</a></li>
+                        <li><a href="https://www.canalconfidencial.com.br/lgpdsenacrs" target="_blank" rel="noopener noreferrer">Canal LGPD</a></li>
+                        <li><a href="https://www.canaldedenuncia.com.br/senac" target="_blank" rel="noopener noreferrer">Canal de Denúncias</a></li>
+                        <li><a href="https://trabalhenosistema.com.br/" target="_blank" rel="noopener noreferrer">Trabalhe Conosco</a></li>
+                    </ul>
+
+                    <h3 class="painel-info__subtitulo">Redes sociais</h3>
+                    <ul class="painel-info__lista">
+                        <li><a href="https://www.instagram.com/senacrs/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                        <li><a href="https://www.facebook.com/senacrsoficial" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                        <li><a href="https://www.linkedin.com/school/senac-rs/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://www.youtube.com/@senacrsoficial" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                    </ul>
+
+                    <h3 class="painel-info__subtitulo">Sobre o Senac-RS</h3>
+                    <ul class="painel-info__lista">
+                        <li><a href="https://www.senacrs.com.br/page/institucional-historico" target="_blank" rel="noopener noreferrer">Histórico</a></li>
+                        <li><a href="https://www.senacrs.com.br/page/institucional-missao" target="_blank" rel="noopener noreferrer">Missão</a></li>
+                    </ul>
+                </aside>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape__grade">
+
+                <div>
+                    <a class="logo" href="../index.html" aria-label="Senac RS, página inicial">
+                        <span class="logo__marca">Senac</span>
+                        <span class="logo__sigla">RS</span>
+                    </a>
+                    <p class="rodape__texto">Educação profissional para quem quer aprender, trabalhar e crescer.</p>
+                </div>
+
+                <nav aria-label="Cursos">
+                    <h2 class="rodape__titulo">Cursos</h2>
+                    <ul class="rodape__lista">
+                        <li><a href="cursos.html?categoria=livres">Cursos Livres</a></li>
+                        <li><a href="cursos.html?categoria=tecnicos">Técnicos</a></li>
+                        <li><a href="cursos.html?categoria=graduacao">Graduação</a></li>
+                        <li><a href="cursos.html?categoria=mba">MBA</a></li>
+                        <li><a href="cursos.html?categoria=aprendiz">Jovem Aprendiz</a></li>
+                    </ul>
+                </nav>
+
+                <nav aria-label="Institucional">
+                    <h2 class="rodape__titulo">Institucional</h2>
+                    <ul class="rodape__lista">
+                        <li><a href="https://www.senacrs.com.br/page/institucional-historico" target="_blank" rel="noopener noreferrer">Histórico</a></li>
+                        <li><a href="https://www.senacrs.com.br/page/institucional-missao" target="_blank" rel="noopener noreferrer">Missão</a></li>
+                        <li><a href="https://www.senacrs.com.br/page/institucional-qualidade" target="_blank" rel="noopener noreferrer">Política de Qualidade</a></li>
+                        <li><a href="https://www.senacrs.com.br/page/sala-imprensa" target="_blank" rel="noopener noreferrer">Sala de Imprensa</a></li>
+                        <li><a href="https://trabalhenosistema.com.br/" target="_blank" rel="noopener noreferrer">Trabalhe Conosco</a></li>
+                    </ul>
+                </nav>
+
+                <nav aria-label="Atendimento e redes sociais">
+                    <h2 class="rodape__titulo">Atendimento</h2>
+                    <ul class="rodape__lista">
+                        <li><a href="unidades.html">Unidades</a></li>
+                        <li><a href="contato.html">Fale conosco</a></li>
+                        <li><a href="https://www.instagram.com/senacrs/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                        <li><a href="https://www.facebook.com/senacrsoficial" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                        <li><a href="https://www.linkedin.com/school/senac-rs/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://www.youtube.com/@senacrsoficial" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                    </ul>
+                </nav>
+
+            </div>
+
+            <p class="rodape__base">
+                Projeto acadêmico de redesign, sem vínculo oficial. Marcas e conteúdos pertencem ao Senac-RS.
+                Informações oficiais em <a href="https://www.senacrs.com.br/" target="_blank" rel="noopener noreferrer">senacrs.com.br</a>.
+            </p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

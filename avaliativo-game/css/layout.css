@@ -27,7 +27,7 @@
     box-shadow: 0 4px 16px #0001;
 }
 
-.forca {
+.reaper {
     flex: 1 1 260px;
     max-width: 320px;
 }
@@ -48,10 +48,10 @@
         gap: var(--espacamento-medio);
     }
 
-    .forca {
+    .reaper {
         flex-basis: auto;
-        width: 60%;
-        max-width: 220px;
+        width: 50%;
+        max-width: 180px;
     }
 
     .painel {
@@ -62,14 +62,29 @@
 
 @media (max-width: 480px) {
     .cabecalho {
-        padding: var(--espacamento-medio);
+        padding: 12px var(--espacamento-medio);
     }
 
     .cabecalho__titulo {
-        font-size: 1.5rem;
+        margin-bottom: 4px;
+        font-size: 1.4rem;
     }
 
     .cabecalho__subtitulo {
-        font-size: 0.9rem;
+        font-size: 0.8rem;
+    }
+
+    .jogo {
+        margin: var(--espacamento-medio) auto;
+        padding: 12px;
+        gap: var(--espacamento-pequeno);
+    }
+
+    .reaper {
+        max-width: 120px;
+    }
+
+    .painel {
+        gap: var(--espacamento-pequeno);
     }
 }

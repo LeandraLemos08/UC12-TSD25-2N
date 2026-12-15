@@ -1,0 +1,65 @@
+.rodape {
+    padding-top: var(--espaco-5);
+    color: #dbe7f3;
+    background-color: var(--cor-azul-escuro);
+  }
+  
+  .rodape__grade {
+    display: grid;
+    grid-template-columns: 1.4fr repeat(3, 1fr);
+    gap: var(--espaco-4);
+  }
+  
+  .rodape .logo__marca {
+    color: var(--cor-branco);
+  }
+  
+  .rodape__texto {
+    margin-top: var(--espaco-2);
+    max-width: 20rem;
+    font-size: 0.92rem;
+  }
+  
+  .rodape__titulo {
+    margin-bottom: 0.75rem;
+    font-size: 1rem;
+    color: var(--cor-branco);
+  }
+  
+  .rodape__lista {
+    display: grid;
+    gap: 0.5rem;
+    font-size: 0.92rem;
+  }
+  
+  .rodape a {
+    color: #dbe7f3;
+  }
+  
+  .rodape a:hover {
+    color: var(--cor-branco);
+  }
+  
+  .rodape :focus-visible {
+    outline-color: var(--cor-branco);
+  }
+  
+  .rodape__base {
+    margin-top: var(--espaco-4);
+    padding: var(--espaco-3) 0;
+    font-size: 0.85rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+  }
+  
+  @media (max-width: 900px) {
+    .rodape__grade {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .rodape__grade {
+      grid-template-columns: 1fr;
+      gap: var(--espaco-3);
+    }
+  }

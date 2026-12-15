@@ -1,0 +1,132 @@
+:root {
+ 
+    --cor-azul: #004a8d;
+    --cor-azul-escuro: #00305c;
+    --cor-azul-claro: #e8f1fa;
+    --cor-laranja: #f7941d;
+    --cor-laranja-escuro: #e07f00;
+  
+    --cor-texto: #1f2933;
+    --cor-texto-suave: #52606d;
+    --cor-fundo: #f5f8fb;
+    --cor-branco: #ffffff;
+    --cor-borda: #d9e2ec;
+    --cor-erro: #c62828;
+    --cor-sucesso: #2e7d32;
+  
+    --fonte-titulo: "Poppins", "Segoe UI", system-ui, sans-serif;
+    --fonte-texto: "Inter", "Segoe UI", system-ui, sans-serif;
+  
+    --espaco-1: 0.5rem;
+    --espaco-2: 1rem;
+    --espaco-3: 1.5rem;
+    --espaco-4: 2.5rem;
+    --espaco-5: 4rem;
+  
+    --raio: 12px;
+    --raio-pequeno: 8px;
+    --sombra: 0 2px 12px rgba(0, 48, 92, 0.08);
+    --sombra-forte: 0 8px 24px rgba(0, 48, 92, 0.16);
+    --largura-maxima: 72rem;
+    --altura-cabecalho: 4.5rem;
+    --transicao: 0.2s ease;
+  }
+  
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--altura-cabecalho) + 1rem);
+  }
+  
+  body {
+    font-family: var(--fonte-texto);
+    line-height: 1.6;
+    color: var(--cor-texto);
+    background-color: var(--cor-fundo);
+  }
+  
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--fonte-titulo);
+    line-height: 1.2;
+    color: var(--cor-azul-escuro);
+  }
+  
+  ul,
+  ol {
+    list-style: none;
+  }
+  
+  img {
+    display: block;
+    max-width: 100%;
+  }
+  
+  a {
+    color: var(--cor-azul);
+  }
+  
+  a:hover {
+    color: var(--cor-azul-escuro);
+  }
+  
+  
+  [hidden] {
+    display: none !important;
+  }
+  
+  :focus-visible {
+    outline: 3px solid var(--cor-azul);
+    outline-offset: 2px;
+  }
+  
+  
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+  
+  .pular-conteudo {
+    position: absolute;
+    top: -4rem;
+    left: 1rem;
+    z-index: 100;
+    padding: 0.6rem 1rem;
+    font-weight: 600;
+    color: var(--cor-azul-escuro);
+    background-color: var(--cor-laranja);
+    border-radius: var(--raio-pequeno);
+    transition: top var(--transicao);
+  }
+  
+  .pular-conteudo:focus {
+    top: 1rem;
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  
+    *,
+    *::before,
+    *::after {
+      transition: none !important;
+    }
+  }

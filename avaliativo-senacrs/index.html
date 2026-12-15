@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Redesign do portal do Senac-RS: encontre cursos e unidades de forma rápida e simples.">
+    <meta name="theme-color" content="#004a8d">
+    <title>Senac-RS | Encontre seu curso</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/main.css">
+    <script src="script/script.js" defer></script>
+</head>
+
+<body data-raiz="">
+
+    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <div class="container cabecalho__interno">
+
+            <a class="logo" href="index.html" aria-label="Senac RS, página inicial">
+                <span class="logo__marca">Senac</span>
+                <span class="logo__sigla">RS</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="menuPainel">
+                <span class="menu-toggle__icone" aria-hidden="true"></span>
+                <span class="sr-only">Abrir menu</span>
+            </button>
+
+            <div class="menu-painel" id="menuPainel">
+                <nav aria-label="Principal">
+                    <ul class="menu">
+                        <li><a class="menu__link" href="index.html" aria-current="page">Início</a></li>
+                        <li><a class="menu__link" href="paginas/cursos.html">Cursos</a></li>
+                        <li><a class="menu__link" href="paginas/unidades.html">Unidades</a></li>
+                        <li><a class="menu__link" href="paginas/contato.html">Contato</a></li>
+                    </ul>
+                </nav>
+
+                <form class="busca busca--cabecalho" action="paginas/cursos.html" role="search">
+                    <label class="sr-only" for="buscaCabecalho">Buscar cursos</label>
+                    <input class="busca__campo" id="buscaCabecalho" type="search" name="busca" placeholder="Buscar cursos">
+                    <button class="botao botao--secundario botao--pequeno" type="submit">Buscar</button>
+                </form>
+            </div>
+
+        </div>
+    </header>
+
+    <main id="conteudo">
+
+        <!-- Destaque principal -->
+        <section class="hero" aria-labelledby="tituloHero">
+            <div class="container hero__conteudo">
+                <p class="hero__sobretitulo">Educação profissional no Rio Grande do Sul</p>
+                <h1 class="hero__titulo" id="tituloHero">Encontre o curso certo para a sua carreira</h1>
+                <p class="hero__texto">
+                    Cursos livres, técnicos, graduação, MBA e Jovem Aprendiz em unidades de todo o estado.
+                </p>
+
+                <form class="busca busca--hero" action="paginas/cursos.html" role="search">
+                    <label class="sr-only" for="buscaHero">O que você quer aprender?</label>
+                    <input class="busca__campo" id="buscaHero" type="search" name="busca" placeholder="O que você quer aprender?">
+                    <button class="botao botao--primario" type="submit">Buscar cursos</button>
+                </form>
+
+                <ul class="hero__atalhos" aria-label="Atalhos por nível de ensino">
+                    <li><a class="chip chip--claro" href="paginas/cursos.html?categoria=livres">Cursos Livres</a></li>
+                    <li><a class="chip chip--claro" href="paginas/cursos.html?categoria=tecnicos">Técnicos</a></li>
+                    <li><a class="chip chip--claro" href="paginas/cursos.html?categoria=graduacao">Graduação</a></li>
+                    <li><a class="chip chip--claro" href="paginas/cursos.html?categoria=mba">MBA</a></li>
+                    <li><a class="chip chip--claro" href="paginas/cursos.html?categoria=aprendiz">Jovem Aprendiz</a></li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Cursos em destaque (os cards são criados pelo JavaScript) -->
+        <section class="secao" aria-labelledby="tituloDestaques">
+            <div class="container">
+                <div class="secao__cabecalho">
+                    <div>
+                        <h2 class="secao__titulo" id="tituloDestaques">Cursos em destaque</h2>
+                        <p class="secao__descricao">Uma seleção para você começar a explorar.</p>
+                    </div>
+                    <a class="link-secao" href="paginas/cursos.html">Ver todos os cursos →</a>
+                </div>
+
+                <div class="grade grade--quatro" id="cursosDestaque"></div>
+                <noscript><p class="nota">Ative o JavaScript para ver os cursos em destaque ou acesse a <a href="paginas/cursos.html">página de cursos</a>.</p></noscript>
+            </div>
+        </section>
+
+        <!-- Chamada: encontrar unidade -->
+        <section class="secao secao--branca" aria-labelledby="tituloUnidade">
+            <div class="container">
+                <div class="chamada">
+                    <div>
+                        <h2 class="chamada__titulo" id="tituloUnidade">Encontre a unidade mais perto de você</h2>
+                        <p class="chamada__texto">Digite a sua cidade e veja endereço, telefone e horário de atendimento.</p>
+                    </div>
+
+                    <form class="busca busca--empilhar" action="paginas/unidades.html" role="search">
+                        <label class="sr-only" for="buscaCidade">Cidade</label>
+                        <input class="busca__campo" id="buscaCidade" type="search" name="cidade" placeholder="Ex.: Caxias do Sul">
+                        <button class="botao botao--secundario" type="submit">Buscar unidade</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Eventos e notícias -->
+        <section class="secao" aria-labelledby="tituloNovidades">
+            <div class="container">
+                <div class="secao__cabecalho">
+                    <h2 class="secao__titulo" id="tituloNovidades">Eventos e notícias</h2>
+                    <a class="link-secao" href="https://www.senacrs.com.br/" target="_blank" rel="noopener noreferrer">Ver tudo no site oficial →</a>
+                </div>
+
+                <div class="duas-colunas">
+
+                    <div>
+                        <h3 class="bloco__titulo">Aulas experimentais gratuitas</h3>
+                        <p class="bloco__texto">Em dezembro e janeiro, conheça o Senac na prática.</p>
+                        <ul class="lista-cards">
+                            <li class="card-evento">
+                                <h4 class="card-evento__titulo">Funcionalidades do Celular para Maturidade</h4>
+                                <span class="selo selo--destaque">Gratuita</span>
+                            </li>
+                            <li class="card-evento">
+                                <h4 class="card-evento__titulo">Confeiteiro</h4>
+                                <span class="selo selo--destaque">Gratuita</span>
+                            </li>
+                            <li class="card-evento">
+                                <h4 class="card-evento__titulo">Cozinheiro</h4>
+                                <span class="selo selo--destaque">Gratuita</span>
+                            </li>
+                            <li class="card-evento">
+                                <h4 class="card-evento__titulo">Hidratação e Reconstrução Capilar</h4>
+                                <span class="selo selo--destaque">Gratuita</span>
+                            </li>
+                            <li class="card-evento">
+                                <h4 class="card-evento__titulo">Lógica da Programação</h4>
+                                <span class="selo selo--destaque">Gratuita</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="bloco__titulo">Notícias</h3>
+                        <p class="bloco__texto">Últimas novidades das unidades e do UniSenac.</p>
+                        <ul class="lista-cards">
+                            <li>
+                                <article class="card-noticia">
+                                    <time class="card-noticia__data" datetime="2026-12-14">14 de dezembro de 2026</time>
+                                    <h4 class="card-noticia__titulo">Senac Cachoeira do Sul abre inscrições para cursos gratuitos</h4>
+                                </article>
+                            </li>
+                            <li>
+                                <article class="card-noticia">
+                                    <time class="card-noticia__data" datetime="2026-12-14">14 de dezembro de 2026</time>
+                                    <h4 class="card-noticia__titulo">Aluna do Senac Carazinho leva acessibilidade a série audiovisual sobre a história do município</h4>
+                                </article>
+                            </li>
+                            <li>
+                                <article class="card-noticia">
+                                    <time class="card-noticia__data" datetime="2026-12-14">14 de dezembro de 2026</time>
+                                    <h4 class="card-noticia__titulo">Competições Senac 2027: duas estudantes da Capital se preparam para disputa nacional</h4>
+                                </article>
+                            </li>
+                            <li>
+                                <article class="card-noticia">
+                                    <time class="card-noticia__data" datetime="2026-12-11">11 de dezembro de 2026</time>
+                                    <h4 class="card-noticia__titulo">Projeto do UniSenac Pelotas aproxima estudantes do mercado</h4>
+                                </article>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape__grade">
+
+                <div>
+                    <a class="logo" href="index.html" aria-label="Senac RS, página inicial">
+                        <span class="logo__marca">Senac</span>
+                        <span class="logo__sigla">RS</span>
+                    </a>
+                    <p class="rodape__texto">Educação profissional para quem quer aprender, trabalhar e crescer.</p>
+                </div>
+
+                <nav aria-label="Cursos">
+                    <h2 class="rodape__titulo">Cursos</h2>
+                    <ul class="rodape__lista">
+                        <li><a href="paginas/cursos.html?categoria=livres">Cursos Livres</a></li>
+                        <li><a href="paginas/cursos.html?categoria=tecnicos">Técnicos</a></li>
+                        <li><a href="paginas/cursos.html?categoria=graduacao">Graduação</a></li>
+                        <li><a href="paginas/cursos.html?categoria=mba">MBA</a></li>
+                        <li><a href="paginas/cursos.html?categoria=aprendiz">Jovem Aprendiz</a></li>
+                    </ul>
+                </nav>
+
+                <nav aria-label="Institucional">
+                    <h2 class="rodape__titulo">Institucional</h2>
+                    <ul class="rodape__lista">
+                        <li><a href="https://www.senacrs.com.br/page/institucional-historico" target="_blank" rel="noopener noreferrer">Histórico</a></li>
+                        <li><a href="https://www.senacrs.com.br/page/institucional-missao" target="_blank" rel="noopener noreferrer">Missão</a></li>
+                        <li><a href="https://www.senacrs.com.br/page/institucional-qualidade" target="_blank" rel="noopener noreferrer">Política de Qualidade</a></li>
+                        <li><a href="https://www.senacrs.com.br/page/sala-imprensa" target="_blank" rel="noopener noreferrer">Sala de Imprensa</a></li>
+                        <li><a href="https://trabalhenosistema.com.br/" target="_blank" rel="noopener noreferrer">Trabalhe Conosco</a></li>
+                    </ul>
+                </nav>
+
+                <nav aria-label="Atendimento e redes sociais">
+                    <h2 class="rodape__titulo">Atendimento</h2>
+                    <ul class="rodape__lista">
+                        <li><a href="paginas/unidades.html">Unidades</a></li>
+                        <li><a href="paginas/contato.html">Fale conosco</a></li>
+                        <li><a href="https://www.instagram.com/senacrs/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                        <li><a href="https://www.facebook.com/senacrsoficial" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                        <li><a href="https://www.linkedin.com/school/senac-rs/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://www.youtube.com/@senacrsoficial" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                    </ul>
+                </nav>
+
+            </div>
+
+            <p class="rodape__base">
+                Projeto acadêmico de redesign, sem vínculo oficial. Marcas e conteúdos pertencem ao Senac-RS.
+                Informações oficiais em <a href="https://www.senacrs.com.br/" target="_blank" rel="noopener noreferrer">senacrs.com.br</a>.
+            </p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo de cursos do Senac-RS com pesquisa por nome e filtros por categoria.">
+    <meta name="theme-color" content="#004a8d">
+    <title>Cursos | Senac-RS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/main.css">
+    <script src="../script/script.js" defer></script>
+</head>
+
+<body data-raiz="../">
+
+    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- Cabeçalho -->
+    <header class="cabecalho">
+        <div class="container cabecalho__interno">
+
+            <a class="logo" href="../index.html" aria-label="Senac RS, página inicial">
+                <span class="logo__marca">Senac</span>
+                <span class="logo__sigla">RS</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="menuPainel">
+                <span class="menu-toggle__icone" aria-hidden="true"></span>
+                <span class="sr-only">Abrir menu</span>
+            </button>
+
+            <div class="menu-painel" id="menuPainel">
+                <nav aria-label="Principal">
+                    <ul class="menu">
+                        <li><a class="menu__link" href="../index.html">Início</a></li>
+                        <li><a class="menu__link" href="cursos.html" aria-current="page">Cursos</a></li>
+                        <li><a class="menu__link" href="unidades.html">Unidades</a></li>
+                        <li><a class="menu__link" href="contato.html">Contato</a></li>
+                    </ul>
+                </nav>
+
+                <form class="busca busca--cabecalho" action="cursos.html" role="search">
+                    <label class="sr-only" for="buscaCabecalho">Buscar cursos</label>
+                    <input class="busca__campo" id="buscaCabecalho" type="search" name="busca" placeholder="Buscar cursos">
+                    <button class="botao botao--secundario botao--pequeno" type="submit">Buscar</button>
+                </form>
+            </div>
+
+        </div>
+    </header>
+
+    <main id="conteudo">
+
+        <!-- Título da página -->
+        <section class="pagina-titulo">
+            <div class="container">
+                <nav aria-label="Você está em">
+                    <ol class="migalhas">
+                        <li class="migalhas__item"><a href="../index.html">Início</a></li>
+                        <li class="migalhas__item" aria-current="page">Cursos</li>
+                    </ol>
+                </nav>
+                <h1 class="pagina-titulo__titulo">Cursos</h1>
+                <p class="pagina-titulo__texto">Pesquise pelo nome ou escolha uma categoria para encontrar o curso ideal.</p>
+            </div>
+        </section>
+
+        <!-- Catálogo: pesquisa, filtros e lista de cursos -->
+        <section class="secao" id="catalogo">
+            <div class="container">
+
+                <form class="busca busca--pagina" id="formBusca" role="search">
+                    <label class="sr-only" for="campoBusca">Pesquisar cursos por nome</label>
+                    <input class="busca__campo" id="campoBusca" type="search" placeholder="Pesquisar curso por nome">
+                    <button class="botao botao--secundario" type="submit">Pesquisar</button>
+                </form>
+
+                <div class="filtros" role="group" aria-label="Filtrar por categoria">
+                    <button class="chip" type="button" data-categoria="todos" aria-pressed="true">Todos</button>
+                    <button class="chip" type="button" data-categoria="livres" aria-pressed="false">Cursos Livres</button>
+                    <button class="chip" type="button" data-categoria="tecnicos" aria-pressed="false">Técnicos</button>
+                    <button class="chip" type="button" data-categoria="graduacao" aria-pressed="false">Graduação</button>
+                    <button class="chip" type="button" data-categoria="mba" aria-pressed="false">MBA</button>
+                    <button class="chip" type="button" data-categoria="aprendiz" aria-pressed="false">Jovem Aprendiz</button>
+                </div>
+
+                <p class="contagem" id="contadorCursos" aria-live="polite"></p>
+
+                <div class="grade" id="listaCursos"></div>
+
+                <div class="vazio" id="semResultados" hidden>
+                    <p><strong>Nenhum curso encontrado.</strong></p>
+                    <p>Tente outro nome ou escolha a categoria "Todos".</p>
+                </div>
+
+                <noscript><p class="nota">Ative o JavaScript para ver o catálogo de cursos.</p></noscript>
+
+                <p class="nota">Catálogo de exemplo. Para valores, datas e turmas, consulte o <a href="https://www.senacrs.com.br/" target="_blank" rel="noopener noreferrer">site oficial</a> ou a unidade.</p>
+            </div>
+        </section>
+
+        <!-- Detalhes de um curso (preenchido pelo JavaScript) -->
+        <section class="secao" id="detalheCurso" aria-labelledby="detalheTitulo" hidden>
+            <div class="container">
+                <button class="botao botao--contorno botao--pequeno" id="botaoVoltar" type="button">← Voltar aos cursos</button>
+
+                <article class="detalhe">
+                    <header class="detalhe__cabecalho">
+                        <span class="selo" id="detalheCategoria"></span>
+                        <h2 class="detalhe__titulo" id="detalheTitulo" tabindex="-1"></h2>
+                        <p class="detalhe__resumo" id="detalheResumo"></p>
+                    </header>
+
+                    <dl class="detalhe__dados">
+                        <div>
+                            <dt>Modalidade</dt>
+                            <dd id="detalheModalidade"></dd>
+                        </div>
+                        <div>
+                            <dt>Onde estudar</dt>
+                            <dd><a href="unidades.html">Consulte as unidades</a></dd>
+                        </div>
+                        <div>
+                            <dt>Valores e datas</dt>
+                            <dd>Confirme com a unidade</dd>
+                        </div>
+                    </dl>
+
+                    <h3 class="detalhe__subtitulo">Como se inscrever</h3>
+                    <ol class="detalhe__passos">
+                        <li>Escolha a unidade mais próxima de você.</li>
+                        <li>Fale com a unidade por telefone ou WhatsApp.</li>
+                        <li>Confira valores, datas e turmas disponíveis e faça a sua matrícula.</li>
+                    </ol>
+
+                    <div class="detalhe__acoes">
+                        <a class="botao botao--primario" id="detalheInscricao" href="contato.html">Pedir informações</a>
+                        <a class="botao botao--contorno" href="unidades.html">Ver unidades</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+        <div class="container">
+            <div class="rodape__grade">
+
+                <div>
+                    <a class="logo" href="../index.html" aria-label="Senac RS, página inicial">
+                        <span class="logo__marca">Senac</span>
+                        <span class="logo__sigla">RS</span>
+                    </a>
+                    <p class="rodape__texto">Educação profissional para quem quer aprender, trabalhar e crescer.</p>
+                </div>
+
+                <nav aria-label="Cursos">
+                    <h2 class="rodape__titulo">Cursos</h2>
+                    <ul class="rodape__lista">
+                        <li><a href="cursos.html?categoria=livres">Cursos Livres</a></li>
+                        <li><a href="cursos.html?categoria=tecnicos">Técnicos</a></li>
+                        <li><a href="cursos.html?categoria=graduacao">Graduação</a></li>
+                        <li><a href="cursos.html?categoria=mba">MBA</a></li>
+                        <li><a href="cursos.html?categoria=aprendiz">Jovem Aprendiz</a></li>
+                    </ul>
+                </nav>
+
+                <nav aria-label="Institucional">
+                    <h2 class="rodape__titulo">Institucional</h2>
+                    <ul class="rodape__lista">
+                        <li><a href="https://www.senacrs.com.br/page/institucional-historico" target="_blank" rel="noopener noreferrer">Histórico</a></li>
+                        <li><a href="https://www.senacrs.com.br/page/institucional-missao" target="_blank" rel="noopener noreferrer">Missão</a></li>
+                        <li><a href="https://www.senacrs.com.br/page/institucional-qualidade" target="_blank" rel="noopener noreferrer">Política de Qualidade</a></li>
+                        <li><a href="https://www.senacrs.com.br/page/sala-imprensa" target="_blank" rel="noopener noreferrer">Sala de Imprensa</a></li>
+                        <li><a href="https://trabalhenosistema.com.br/" target="_blank" rel="noopener noreferrer">Trabalhe Conosco</a></li>
+                    </ul>
+                </nav>
+
+                <nav aria-label="Atendimento e redes sociais">
+                    <h2 class="rodape__titulo">Atendimento</h2>
+                    <ul class="rodape__lista">
+                        <li><a href="unidades.html">Unidades</a></li>
+                        <li><a href="contato.html">Fale conosco</a></li>
+                        <li><a href="https://www.instagram.com/senacrs/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                        <li><a href="https://www.facebook.com/senacrsoficial" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                        <li><a href="https://www.linkedin.com/school/senac-rs/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://www.youtube.com/@senacrsoficial" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                    </ul>
+                </nav>
+
+            </div>
+
+            <p class="rodape__base">
+                Projeto acadêmico de redesign, sem vínculo oficial. Marcas e conteúdos pertencem ao Senac-RS.
+                Informações oficiais em <a href="https://www.senacrs.com.br/" target="_blank" rel="noopener noreferrer">senacrs.com.br</a>.
+            </p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

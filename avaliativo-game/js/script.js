@@ -58,7 +58,7 @@ function atualizarErros() {
     elContadorErros.textContent = letrasErradas.length;
     elLetrasErradas.textContent = letrasErradas.length > 0 ? letrasErradas.join(", ") : "-";
 
-  partesDoBoneco.forEach((parte, indice) => {
+    partesDoBoneco.forEach((parte, indice) => {
         if (indice < letrasErradas.length) {
             parte.classList.add("forca__parte--visivel");
         } else {
