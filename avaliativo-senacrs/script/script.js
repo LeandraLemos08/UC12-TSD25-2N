@@ -666,7 +666,7 @@ const primeiroNome = formulario.querySelector("#nome").value.trim().split(" ")[0
         formulario.reset();
         campos.forEach((campo) => mostrarErro(campo, ""));
 
-        mensagemSucesso.textContent = `Obrigado, ${primeiroNome}! Sua mensagem foi registrada. (Simulação: este projeto não envia dados.)`;
+        document.querySelector("#textoSucesso").textContent = `Obrigado, ${primeiroNome}! Sua mensagem foi registrada. (Simulação: este projeto não envia dados.)`;
         mensagemSucesso.hidden = false;
         mensagemSucesso.focus();
     });
